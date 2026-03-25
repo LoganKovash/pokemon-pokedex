@@ -17,6 +17,8 @@ A Pokédex web app built with Nuxt 3, Vue 3, and TypeScript.
 
 ## Setup
 
+### Make sure you are using Node version >20 (I used 22)
+
 ```bash
 npm install
 npm run dev
